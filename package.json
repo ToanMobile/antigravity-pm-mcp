@@ -20,7 +20,7 @@
     "lint": "node --check bin/antigravity-pm-mcp.js && for f in src/*.js tests/*.js; do node --check $f || exit 1; done"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "license": "MIT",
   "private": true,
